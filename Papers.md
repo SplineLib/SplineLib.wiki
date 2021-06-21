@@ -1,0 +1,1 @@
+* SplineLib: A Modern Multi-Purpose C++ Spline Library: [Advances in Engineering Software](https://www.sciencedirect.com/science/article/abs/pii/S0965997819308488?via%3Dihub ".pdf of article") and [arxiv](https://arxiv.org/abs/2002.12323 ".pdf of preprint")
